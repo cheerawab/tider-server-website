@@ -3,6 +3,9 @@ import "./globals.css";
 import { cn } from "@/lib/utils";
 import Navbar from "@/components/Navbar";
 import GlobalBackground from "@/components/GlobalBackground";
+import ClarityAnalytics from "@/components/ClarityAnalytics";
+import { Analytics } from "@vercel/analytics/next";
+import GoogleAnalytics from "@/components/GoogleAnalytics";
 
 export const metadata: Metadata = {
     title: "潮汐之境 TiderRealm",
@@ -22,6 +25,9 @@ export default function RootLayout({
                 <div className="relative z-10">
                     {children}
                 </div>
+                <ClarityAnalytics />
+                <Analytics />
+                <GoogleAnalytics />
             </body>
         </html>
     );
