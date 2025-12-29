@@ -8,8 +8,30 @@ import { Analytics } from "@vercel/analytics/next";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 
 export const metadata: Metadata = {
-    title: "潮汐之境 TiderRealm",
-    description: "一個養老伺服器。不趕路，可隨意生活。",
+    title: "潮汐之境 TiderRealm | 盡享愜意Minecraft養老生活",
+    description: "在潮汐之境，遠離塵囂，回歸純粹的Minecraft樂趣。專注於建築、探索與休閒社交的養老伺服器。不趕路，可隨意生活。",
+    openGraph: {
+        type: "website",
+        locale: "zh_TW",
+        url: "https://tider-server-website.vercel.app/",
+        siteName: "潮汐之境 TiderRealm",
+        title: "潮汐之境 TiderRealm | 盡享愜意Minecraft養老生活",
+        description: "在潮汐之境，遠離塵囂，回歸純粹的Minecraft樂趣。專注於建築、探索與休閒社交的養老伺服器。不趕路，可隨意生活。",
+        images: [
+            {
+                url: "/images/hero-bg.png",
+                width: 1200,
+                height: 630,
+                alt: "潮汐之境 TiderRealm",
+            },
+        ],
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: "潮汐之境 TiderRealm | 盡享愜意Minecraft養老生活",
+        description: "在潮汐之境，遠離塵囂，回歸純粹的Minecraft樂趣。專注於建築、探索與休閒社交的養老伺服器。",
+        images: ["/images/hero-bg.png"],
+    },
 };
 
 export default function RootLayout({
